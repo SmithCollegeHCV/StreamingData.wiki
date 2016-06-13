@@ -1,0 +1,48 @@
+##Friday June 10th 
+
+
+
+## Thursday June 9th
+I was having issues bringing the selection to the front and had to meet with Jordan to figure the issue out. Instead of using the selection tool that I was using we used the svg brush which took very little time to implement and looks good. Additionally, I found out that we were importing the data twice so I changed the code so that we import data only once. I tried to make it so we only have one line path which we take a snap shot of. This seemed to work for the most part but I could not figure out how to bring the snapshot path to the font. I will put that on the to do list. 
+
+##Wednesday June 8th 
+Selection now snaps to region if user is selected only within one region . I also helped alice with waffle.io, entering a pull request, and explained node. Next goals are to snap to the region with the most area highlighted if the user accidentally highlights two sections. 
+
+## Tuesday June 7th 
+Working on highlighting errors within graph. Right now I can highlight any part of the visualization but now I am trying to get it to work only in the seclected section. 
+
+
+## Monday June 6th 
+Working on integrating the webpage within a Hit. Tried to use api libraries to do it through node but I was getting errors from aws. The only way that it works is to create a survey link. Moved on to working on the visualizations. 
+
+## Thurs and Friday June 2nd and 3rd
+
+Reformatted data into redis and worked on starting and stopping mouse recordings when you start and stop the module. 
+
+> Hey Sam! I think these updates may be a little stale, but nice work getting everything up and running last week. Let's see if we can figure out Alice's JS bug that's causing the visualization to lag, and then integrate her stuff with yours to do a test run of the complete experiment end-to-end. 
+
+> Hi, Not sure what you mean by stake?? 
+
+###Wednesday June 1st, 2016
+Created websockets that communicate all mouseevents and times those events occured. All that needs to happen with the websockets is for those events to be saved into the redis database. I also spent a chunk of the morning trying add to the blocked-works.json file but we dont need to use it! 
+
+###Tuesday May 31st, 2016 
+The reasons that the app was not working is that one of the dependencies was not installed, redis was not being recognized, and the app was trying to use a port that was already in use. I Fixed all node dependency issues, figured out how to run redis and the redis client, and changed the port. Any version of our app must use port 3000. This can be changed in app.js. The website is up and running!! 
+
+The app is now also connected to master on github so we will just have to pull when we need to update we can just pull from terminal and it will continue to run. 
+
+Data goes to redis server as a hash. figured out how to access test data. 
+
+###Friday May 27th,2016 
+
+I uploaded all the files and configured the apache server on the bitnami cloud. here is the link to the project http://ec2-54-82-244-201.compute-1.amazonaws.com. The website isn't up but restarting apache doesn't give me any errors. I need to look at error logs but I think I am pretty close to having the site up. Other thoughts, I think it would be cool to have this link to github. 
+
+> JORDAN: Awesome work, Sam! Can you give me a little more detail on what you mean by "have this link to github"? Do you mean having the bitnami cloud pull the latest stable version from the repo?
+
+> SAM: Hi, yes that's exactly what I was thinking. On Heroku, another service that I was trying to use, once you update the master branch on the repo it automatically goes into production. It seems very efficient and streamlined. 
+
+> JORDAN: Does something like <https://gitlab.com/> solve this? I think Bitnami has existing hooks for this...
+
+###Thursday May 26, 2016
+
+Figured out how to use external d3 libraries within node framework and also loaded a node example in a module. Tried to deploy on modulus, heroku, and bitnami. Modulus does not have support for redis. I cannot sftp into bitnami, and I am currently trying to debug heroku. Lane suggests using digitalOcean but I don't have a credit card to use to get my github free trail. 
