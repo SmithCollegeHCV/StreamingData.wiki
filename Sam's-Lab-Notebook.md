@@ -1,5 +1,9 @@
-##Friday June 10th 
 
+## Monday June 11th
+Today I was working on getting the first condition up and running. I created a naming system, made sure the click listeners were working.  I also changed the redis listeners to distinguish between click and button events. I then worked on creating an anomaly checker to see if the path on the screen contains an anomaly and sending that to the backend. My aws password and username were compromised today so I had to spend an hour on the phone with them this morning. 
+
+##Friday June 10th 
+I was working on getting all individual components of working together: click listeners that write to redis, highlighting errors, and multiple types of event listeners. I got stuck on how to detect an error within the region chosen. 
 
 
 ## Thursday June 9th
