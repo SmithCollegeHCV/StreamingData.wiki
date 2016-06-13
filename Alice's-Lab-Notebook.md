@@ -1,0 +1,62 @@
+##10/06
+goal for today: finish the tutorial!
+***
+##09/06
+goal for today: finish the first page for the tutorial, which displays a simple version of a line with out anomaly and make it loop.
+
+
+end of the day:
+finished the first page, and generated some datasets for the tutorial.
+***
+##08/06
+- Sam helped me set up the node and redis so I can view the webpage on my own computer
+- start making the tutorial which is displayed before the survey starts
+***
+##07/06
+- added eventListener to spacebar, enter key and click
+***
+## 06/06
+- still trying to figure out the lagging problem while using another way to draw the line(read three datasets and store them in an array before drawing line), but end up deciding to move on to the next stage first.
+***
+##week3 31/05 - 03/06
+
+day5: figure out what causes the line to lag, add more interactions to the visualization.
+
+day4: Same goal as yesterday's, change plan!
+
+- just keep making copies of the first svg and add it to the second one.
+
+end of the day: successfully add the eventListener to "enter" key, but the visualization start to lag.
+
+day3: Make another svg on the left half of the window after the user click the key, which  shows the current portion of the path. My current plan is:
+
+- make an identical svg as the first one.
+
+- make the path move without showing its movement, show a capture of the svg when the user click it.
+
+ end of the day: Made a svg but can't capture a series of movement of the line(I can capture one), which means...the plan didn't work :(
+
+ day2: Add eventListener to a key, so that the user can click the key after detecting an abnormal pattern(stretching, shrinking or anomaly), after clicking the key, get a screenshot of the svg and display on the right half of the window.
+
+ end of the day: successfully add the eventListener, but Jordan gave a better solution for the display part. Instead of getting a screenshot, I can create another svg file so it is easier to keep track of the data and make interaction with the data.
+
+ day1: try to figure out how to "stretch" the data using java, my current plan is
+- get a list of random number and make stretching on these data
+
+- instead of taking there index as their x coordinates, multiply their index by 2 or 3, and also the index of the following 10 numbers(all the parameters can be changed if not appropriate)
+
+- calculate the total offset of the index and add the offset to every following data
+
+- read the tsv file and try to modify the file and add noise and anomalies in it
+
+ end of the day: Instead of rewriting it again and add the anomaly, I add the anomaly directly while writing the file, which also works. 
+***
+##week2 23/05 - 27/05
+
+-   Using java to generate a tsv dataset with specific pattern and a certain amount of noise and anomalies
+-   Using d3 to read the tsv file and draw the corresponding lines on the browser(visualize data) 
+***
+##week1 16/05 - 20/05
+
+-   Learn how to use d3 and create simple shapes using d3
+***
