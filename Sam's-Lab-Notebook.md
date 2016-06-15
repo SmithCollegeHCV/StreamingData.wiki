@@ -1,5 +1,12 @@
+## Wednesday June 15th
 
-## Monday June 11th
+
+
+## Tuesday June 14th 
+Field Trip!
+
+
+## Monday June 12th
 Today I was working on getting the first condition up and running. I created a naming system, made sure the click listeners were working.  I also changed the redis listeners to distinguish between click and button events. I then worked on creating an anomaly checker to see if the path on the screen contains an anomaly and sending that to the backend. My aws password and username were compromised today so I had to spend an hour on the phone with them this morning. 
 
 ##Friday June 10th 
