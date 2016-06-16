@@ -1,6 +1,6 @@
 ## Wednesday June 15th
 
-
+Worked on figuring out how to know what data is visible because my original way of doing it was wrong. Jordan and I talked about it and realized there is a trivial way of doing it if we change how we are drawing the path on the screen which would probably fix the lagging issue. Was working on changing that with Alice. 
 
 ## Tuesday June 14th 
 Field Trip!
