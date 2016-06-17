@@ -1,3 +1,14 @@
+## Friday June 17th 
+I began the day by looking how the data was being saved on the page. I am not familiar with redis so I figured out how to pull down the data with the built in experimentr commands. However, these commands were giving me an [object object]. I decided to save all the data as a string instead . I found out the only step that was wrong was how we were saving it to the database. I figured out how to save it in the following way HMSET key --> postId field --> pageId which would get you the data by each page. So if I wanted to look at the data from user1 on the debrief page I would just type into the server  HMGET 'user1' 'debrief'. The only problem now is when I try to pull.sh in that information it doesnt parse any of the information and concatenates it so it isn't an object that works for data collection.  It looks like this 
+
+{\"postId\":\"ipk58nld\",\"time_start_experiment\":1466192637709,\"workerId\":\"da\",\"pageId\":\"consent\",\"time_start_websocketTest\":1466192647214,\"time_end_demo\":1466192686397,\"time_diff_demo\":null,\"time_end_experiment\":1466192691461,\"time_diff_experiment\":53752,\"timestamp\":1466192691482}"
+
+Currently working on making the pull.sh save it as a json object that would look like this  {userId:user1{consent: data1, condition1: data2, debrief: data3  }} Or something like that. 
+
+## Thursday June 16th 
+Finished reworking the visualization to do a push/slide method instead of loading the whole file and moving it over.With this method I wrote a method that checks if the anamoly is present. I noticed that the data was written so that every second of the visualization had an anomoly and so we had to start rewriting the code. We also figured out a way to load all the files together so we only have one callback function instead of several. I started looking at the steps we needed to take to make sure that the project was ready to deploy. Most functions are done/ready (all buttons work, data loads, data is saved, can find if anomoly is present). However, I found out that the server side code was not giving me the right data. It would return an [object object ] which I couldn't access. I ended the day there. 
+
+
 ## Wednesday June 15th
 
 Worked on figuring out how to know what data is visible because my original way of doing it was wrong. Jordan and I talked about it and realized there is a trivial way of doing it if we change how we are drawing the path on the screen which would probably fix the lagging issue. Was working on changing that with Alice. 
