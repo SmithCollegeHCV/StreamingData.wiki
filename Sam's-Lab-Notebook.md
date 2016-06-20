@@ -1,3 +1,9 @@
+## Monday June 20th
+Worked for all/most of the day on resolving merge conflicts and putting up the site. There were a lot of conflicts and I spent an or two trying to resolve them before I had to scrape them and start over. I also debugged any issues that might have come up during the merge and finally I pushed on to the bitnami site. There is a socket polling error which I have yet to figure out but it is so so so close. 
+
+## Sunday June 19th
+Finished things with Data collection. Double checked that it collected data from various users and started looking at the analysis js files to see what we could use or what we need to change. 
+
 ## Friday June 17th 
 I began the day by looking how the data was being saved on the page. I am not familiar with redis so I figured out how to pull down the data with the built in experimentr commands. However, these commands were giving me an [object object]. I decided to save all the data as a string instead . I found out the only step that was wrong was how we were saving it to the database. I figured out how to save it in the following way HMSET key --> postId field --> pageId which would get you the data by each page. So if I wanted to look at the data from user1 on the debrief page I would just type into the server  HMGET 'user1' 'debrief'. The only problem now is when I try to pull.sh in that information it doesnt parse any of the information and concatenates it so it isn't an object that works for data collection.  It looks like this 
 
