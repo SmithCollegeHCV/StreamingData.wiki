@@ -1,3 +1,16 @@
+## Thursday June 23rd 
+
+Today I am working on condition 2. I don't think I can really advance the server issue and I am stuck on the modular js thing. 
+
+
+## Wednesday June 22nd 
+
+Only worked 4 hours today because I was feeling pretty sick. I was mostly trying to figure out how to make the tests more modular. They are pretty much the same layout but have only slightly different variable. We should be able to use the same js file for all the speeds in each condition. However, the I can't get the js file to be read on page load with parameters. I think it must be something really dumb that I can't see because this should be pretty simple. I also found out that jquery does not work with current version of node. Heads up!! 
+
+## Tuesday June 21st
+
+I forgot to add a couple of pages from Alice's push and added the last page and debugged all changes that came with that. I added the new data files that Alice emailed to me and double checked that everything worked. I then pushed to the server. I tried to resolve the server socket polling issue which I think has to do environment variables in deploy because the app works in localhost. I tried to switch from pm2 to nodemon because I used nodemon to serve up files on my local computer so I thought it might be the reason that the sockets were not working. However, once I did that I got a 503 message and when I tried to switch back to pm2 I was still getting a 503. It turns out the aws was down and I am not sure why that happened. Reached out to Jordan to see what is going on. Hopefully bitnami support can help.  
+
 ## Monday June 20th
 Worked for all/most of the day on resolving merge conflicts and putting up the site. There were a lot of conflicts and I spent an or two trying to resolve them before I had to scrape them and start over. I also debugged any issues that might have come up during the merge and finally I pushed on to the bitnami site. There is a socket polling error which I have yet to figure out but it is so so so close. 
 
