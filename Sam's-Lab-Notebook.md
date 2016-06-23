@@ -1,6 +1,6 @@
 ## Thursday June 23rd 
 
-Today I am working on condition 2. I don't think I can really advance the server issue and I am stuck on the modular js thing. 
+Today I am working on condition 2. I don't think I can really advance the server issue and I am stuck on the modular js thing. I helped alice for the beginning of the day get up to date with master and fixed all issues in her git. She didn't have an ssh key so we set one up so she could pull from master. She also didn't have write permissions on the files she pulled down so I solved that with chmod. Then I showed her basic branching strategies, merge tools, and explained where we are in master. She kept getting old errors because she hadn't pulled down the most recent master. 
 
 
 ## Wednesday June 22nd 
