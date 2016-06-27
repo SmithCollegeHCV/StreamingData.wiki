@@ -1,3 +1,13 @@
+
+## Monday June 27th
+Mostly working on fixing the timer issue so that it validates after 5 min and moves to the next page. I then found out that I made a mistake on a merge and didnt include some of Alice's code so we put that code into the d1.js file. Then I was finding that the additional survey questions didnt have a page id so were being saved to the database incorrectly. I fixed that and upon looking at the database found out that the mouse recordings were broken because of how I changed the code when I made it modular and also how I change the mouse listener. I fixed that and pushed to master so now it should work 100%. I am going to start writing unit tests so that when something breaks its super obvious. I think there are a couple changes to make before we launch to the public but nothing super substantial. 
+
+##Sunday June 26th 
+I worked only an hour today and I was mostly looking into the merge of a pull request. On the merge the data was longer than the timer so I was working on pinpointing what I could do to change how we activate the next button. 
+
+## Friday June 24th
+The websockets broke on bitnami today so I spent some time trying to figure out why it would suddenly stop working. We changed to another service. While I was waiting to change services, I was working on getting the extra pages such as demographics and nasa to save data and also make the next button work on those pages. The issue was that those pages didnt have a page id and that we needed to handle mouse events diffrently. I also reintegrated the timer that was lost in a merge. Jordan and I checked that the site was up on the new server and that sockets worked and they did which was great and also wierd that they would stop working on the last server. 
+
 ## Thursday June 23rd 
 
 Today I am working on condition 2. I don't think I can really advance the server issue and I am stuck on the modular js thing. I helped alice for the beginning of the day get up to date with master and fixed all issues in her git. She didn't have an ssh key so we set one up so she could pull from master. She also didn't have write permissions on the files she pulled down so I solved that with chmod. Then I showed her basic branching strategies, merge tools, and explained where we are in master. She kept getting old errors because she hadn't pulled down the most recent master. 
