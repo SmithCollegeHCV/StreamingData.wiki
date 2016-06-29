@@ -1,4 +1,8 @@
 
+## Tuesday June 28th 
+
+Yesterday I was working on reformatting the code so it is easier to read and much more modular. I also was working on making sure the tutorial works in the way we want it to. I finished the tutorial yesterday and reformatted most of the code. 
+
 ## Monday June 27th
 Mostly working on fixing the timer issue so that it validates after 5 min and moves to the next page. I then found out that I made a mistake on a merge and didnt include some of Alice's code so we put that code into the d1.js file. Then I was finding that the additional survey questions didnt have a page id so were being saved to the database incorrectly. I fixed that and upon looking at the database found out that the mouse recordings were broken because of how I changed the code when I made it modular and also how I change the mouse listener. I fixed that and pushed to master so now it should work 100%. I am going to start writing unit tests so that when something breaks its super obvious. I think there are a couple changes to make before we launch to the public but nothing super substantial. Also downloaded jasmine and will begin writing unit tests tomorrow on most functions. 
 
