@@ -1,5 +1,17 @@
 ***
-##week3 31/05 - 03/06
+##06/07
+- created a function to return the index of the brushed zone and associated it with the brush element
+- trying to apply function "checkForAnomaly" to the brushed zone instead of the whole display zone
+***
+##week7 27/06 - 01/07
+- start working on the second condition
+- make a copy of the three lines and display them next to the original lines every time the user click the button, no lagging problem this time!
+-modified the layout of the webpage
+***
+##week5 - week6 13/06 - 24/06
+- instead of reading the whole dataset and moving the whole line, we created a temporary array that only holds the data which is on display, and use the "push" and "shift" to update the array. Lagging problem solved!
+- added border to the display zone, make the border shrink every time the user click the button, just to show them they successfully clicked the button.
+- generated enough dataset (nine in total, three for slow, three for medium, three for fast)
 ***
 ##10/06
 goal for today: finish the tutorial!
