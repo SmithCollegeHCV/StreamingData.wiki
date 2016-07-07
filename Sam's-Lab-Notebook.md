@@ -1,3 +1,21 @@
+# Thursday July 7th
+
+## Wednesday July 6th 
+Today I figured out how to load the documentation properly on to a webpage and you can find it on site:4000/docs. Then I started trying to figure out how to load the variable and the d1 experiment automatically based on a div tag in the html page. It works now and I have merged. I think the last thing you really have to do for d1 is create unit tests but I still havent figured out how to do that. I started working on the transcription software now. Having fun. 
+
+## Tuesday July 5th 
+Websockets were messing up on the second batch so I was trying to figure out why they were not working. Jordan decided to switch normal HTTP Posts so I rewrote the code to only use that and pushed to master. I checked the data and it seemed to work! I started to figure out how to document using JSdocs. I documented all the code but couldnt figure out how put them all on a webpage. I also started to look at how to use Jasmine to test our code. Still haven't figured it out. 
+
+## Friday July 1st
+I finished the loading problem today and fixed all minor bugs that came with like a button pressed issue and border interaction. Checked that the data was sent back correctly. Merged to master. 
+
+
+## Thursday June 30th
+Today I was trying to figure out what was wrong with the page loading. I tried using synch and defer which comes with HTML5 but that didnt end up working and I was worried that I would have to combine all the files in one big javscript file again. It would work if we loaded it on the main index page but the only problem was that we wouldnt be able to load based on condition. I looked around the web and found browserify which I started to play with.  
+
+
+## Wednesday June 29
+I was working on separating out the graph components and creating a general file which contains the functions that all the conditions would be using. I also spent most of the day trying to figure out why the first batch data didnt look right and why we were getting so many errors. I looked at the pull.sh which worked and it turned out that the pages werent loading sometimes and we were getting a lot of complaints that the experiement wouldnt load. Figured out that some of the pages werent loading in the right order. 
 
 ## Tuesday June 28th 
 
