@@ -1,3 +1,6 @@
+***
+##week3 31/05 - 03/06
+***
 ##10/06
 goal for today: finish the tutorial!
 ***
