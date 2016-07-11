@@ -1,4 +1,11 @@
-# Thursday July 7th
+## Saturday July 9th
+Looked at diffrent unit test options and read up on them. Started looking at Jasmine with grunt and karma but I think the best option is Tape. I have downloaded it and I am about to start writing tests. 
+
+## Friday July 8th
+We launched a batch but all the data was incorrectly saved so I fixed how it was being saved. I also had to fix npm because it was acting wierd and it took a while longer than expected. I also started using Watchify to automatically compile all bundle files.  Decided that we really need to start using  Unit tests and have started looking at how we might want to do unit tests considering we are using browserify. 
+
+## Thursday July 7th
+I got the transcription software to work for the most part. It converts video to just audio, takes audio hit the apis, and the saves the text. The only problem is I dont have the right times for each  word, so I ended up changing the library I am using to hit the api and ask for the time of each word. My final step is to make and save srt files. 
 
 ## Wednesday July 6th 
 Today I figured out how to load the documentation properly on to a webpage and you can find it on site:4000/docs. Then I started trying to figure out how to load the variable and the d1 experiment automatically based on a div tag in the html page. It works now and I have merged. I think the last thing you really have to do for d1 is create unit tests but I still havent figured out how to do that. I started working on the transcription software now. Having fun. 
