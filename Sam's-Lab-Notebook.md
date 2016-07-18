@@ -1,3 +1,21 @@
+## Monday July 18
+Alice finished condition 2 so we began merging the master and her branch. I had changed the loading in the branch a while ago so we had to figure out how to merge her code with browserify. There were many merge conflicts so it took a long time to merge but it works! 
+
+## Friday July 15
+I fixed the data issue again today and triple checked that it would work. Pushed to master and pulled into the server. Today I was working on choosing the best word. It is mostly working but there is a bug in it that I cannot really find. There was an issue with None types that I solved but it is very close to creating the correct sentence. 
+
+## Thursday July 14
+I was working on creating a parser that would create a list of dictionaries with the same word and its probabilities so I can quickly sum and choose the best word. Found out that the data in the streaming data project wasnt being saved correctly again. 
+
+## Wednesday July 13
+Today I was working on comparing different api's and their probabilities to create the best subtitle answer. I have decided to use weighted average. Mostly I was hanging out with the other lab and giving tours and eating amazing indian food. 
+
+## Tuesday July 12 
+Focused on the closed caption project. I wrote a python method to parse the api response into an srt and automatically load captions into the video file. 
+
+## Monday July 11
+I spent most of the day looking up how to run unit tests. I downloaded testling and tape to run unit tests but whatever I tried to do it wouldn't work. I continuously failed all my tests. Not sure how to continue but it would be a helpful tool for merging and double checking that everything is running.  
+
 ## Saturday July 9th
 Looked at diffrent unit test options and read up on them. Started looking at Jasmine with grunt and karma but I think the best option is Tape. I have downloaded it and I am about to start writing tests. 
 
