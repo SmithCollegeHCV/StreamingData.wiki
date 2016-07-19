@@ -1,3 +1,19 @@
+##19/07
+-start the third condition
+
+***
+##18/07
+-condition 2 merged!
+
+***
+##07/07 - 15/07
+-brush added
+-changed the way how information of the three lines is stored, to be more specific, the old way in which we used ".datum" is not giving us a constant array, it is just a reference that is being updated. So I made the copy of the three lines into an object and make the "noise" and "value" into their features. 
+-successfully get data of the selected zone
+-made the general.js and conditionComponents.js workable for both the conditions
+-submit button works well
+-made a new css file for condition 2 
+
 ***
 ##06/07
 - created a function to return the index of the brushed zone and associated it with the brush element
