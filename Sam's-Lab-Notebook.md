@@ -1,3 +1,6 @@
+## Tuesday July 19
+I created documentation for the project in the read me including basic commands to run the project. I then redid the css files because the merge effected the layout of the pages. I then was working on fixing the closed captioning program. It was not getting the best results and even when it did get a result that made sense it would miss words. I added a grammar program to fix capitalization and also find missing words like a, the, I, etc. I ran it with one of the videos but because of the length of the videos, the APIs will not except the audio. I have to chunk the audio and send it in parcels. I also, went into the server pulled down the latest batch and uploaded the changes to master. I tested both the front end interaction and also looked at the Data to check if it saved. 
+
 ## Monday July 18
 Alice finished condition 2 so we began merging the master and her branch. I had changed the loading in the branch a while ago so we had to figure out how to merge her code with browserify. There were many merge conflicts so it took a long time to merge but it works! 
 
@@ -17,19 +20,19 @@ Focused on the closed caption project. I wrote a python method to parse the api 
 I spent most of the day looking up how to run unit tests. I downloaded testling and tape to run unit tests but whatever I tried to do it wouldn't work. I continuously failed all my tests. Not sure how to continue but it would be a helpful tool for merging and double checking that everything is running.  
 
 ## Saturday July 9th
-Looked at diffrent unit test options and read up on them. Started looking at Jasmine with grunt and karma but I think the best option is Tape. I have downloaded it and I am about to start writing tests. 
+Looked at different unit test options and read up on them. Started looking at Jasmine with grunt and karma but I think the best option is Tape. I have downloaded it and I am about to start writing tests. 
 
 ## Friday July 8th
-We launched a batch but all the data was incorrectly saved so I fixed how it was being saved. I also had to fix npm because it was acting wierd and it took a while longer than expected. I also started using Watchify to automatically compile all bundle files.  Decided that we really need to start using  Unit tests and have started looking at how we might want to do unit tests considering we are using browserify. 
+We launched a batch but all the data was incorrectly saved so I fixed how it was being saved. I also had to fix npm because it was acting weird and it took a while longer than expected. I also started using Watchify to automatically compile all bundle files.  Decided that we really need to start using  Unit tests and have started looking at how we might want to do unit tests considering we are using browserify. 
 
 ## Thursday July 7th
-I got the transcription software to work for the most part. It converts video to just audio, takes audio hit the apis, and the saves the text. The only problem is I dont have the right times for each  word, so I ended up changing the library I am using to hit the api and ask for the time of each word. My final step is to make and save srt files. 
+I got the transcription software to work for the most part. It converts video to just audio, takes audio hit the apis, and the saves the text. The only problem is I don't have the right times for each  word, so I ended up changing the library I am using to hit the api and ask for the time of each word. My final step is to make and save srt files. 
 
 ## Wednesday July 6th 
 Today I figured out how to load the documentation properly on to a webpage and you can find it on site:4000/docs. Then I started trying to figure out how to load the variable and the d1 experiment automatically based on a div tag in the html page. It works now and I have merged. I think the last thing you really have to do for d1 is create unit tests but I still havent figured out how to do that. I started working on the transcription software now. Having fun. 
 
 ## Tuesday July 5th 
-Websockets were messing up on the second batch so I was trying to figure out why they were not working. Jordan decided to switch normal HTTP Posts so I rewrote the code to only use that and pushed to master. I checked the data and it seemed to work! I started to figure out how to document using JSdocs. I documented all the code but couldnt figure out how put them all on a webpage. I also started to look at how to use Jasmine to test our code. Still haven't figured it out. 
+Websockets were messing up on the second batch so I was trying to figure out why they were not working. Jordan decided to switch normal HTTP Posts so I rewrote the code to only use that and pushed to master. I checked the data and it seemed to work! I started to figure out how to document using JSdocs. I documented all the code but couldn't figure out how put them all on a webpage. I also started to look at how to use Jasmine to test our code. Still haven't figured it out. 
 
 ## Friday July 1st
 I finished the loading problem today and fixed all minor bugs that came with like a button pressed issue and border interaction. Checked that the data was sent back correctly. Merged to master. 
