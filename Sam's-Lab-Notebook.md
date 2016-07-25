@@ -1,3 +1,14 @@
+## Monday July 25 
+
+## Friday July 22
+Continued to work on the anomaly codes to make sure that all the conditions in each difficulty works and sends to the back end correctly. 
+
+## Thursday July 21
+Today I launched d1 spd 2 and merged in the changes made in the previous days (changing the data anomalies to fit into spd 0), I spent most of the day working on adding anomaly codes into all the data and making sure that it is logged into a time sheet and also is sent to the backend. Now instead of a T/F if anomaly exists it send you an anomaly list if they exist. I also spent more time on the Mental Health project. I got the code running and started looking at the different libraries that the team was looking at. 
+
+## Wednesday July 20
+I looked at the issue with the closed captioning. The lengths of the videos are too long to hit the api all at once so I had to chunk the video segments. I was trying to use one library that was not working so I switched to pydubs. I also worked on creating a speed  0 instead of a speed 3 because the speed was too high. I then checked the data but the data for speed 3 does not work for speed 0. I then noticed that the speed of the data also depends on the computer used. We decided to use codes to label Anomalies. I also created a text files of times of when the anomalies occur for each condition. I also started working on the Mental Health project, I mostly tried to figure out what the problem was and how to setup the project. 
+
 ## Tuesday July 19
 I created documentation for the project in the read me including basic commands to run the project. I then redid the css files because the merge effected the layout of the pages. I then was working on fixing the closed captioning program. It was not getting the best results and even when it did get a result that made sense it would miss words. I added a grammar program to fix capitalization and also find missing words like a, the, I, etc. I ran it with one of the videos but because of the length of the videos, the APIs will not except the audio. I have to chunk the audio and send it in parcels. I also, went into the server pulled down the latest batch and uploaded the changes to master. I tested both the front end interaction and also looked at the Data to check if it saved. 
 
