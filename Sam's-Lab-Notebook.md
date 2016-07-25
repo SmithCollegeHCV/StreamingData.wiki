@@ -1,7 +1,8 @@
 ## Monday July 25 
+Merged and tested the logs on master. Everything works well. I then returned to the closed captioning project. I found out how to concat and iterate through the audio segments but it is giving me pretty bad results. I have to spice in segements of 10-15 seconds. I realized I have to concat the object results which doesn't work simply with object.update(new_object). I will have to figure out how to concat this complicated objects before I can get it to work. 
 
 ## Friday July 22
-Continued to work on the anomaly codes to make sure that all the conditions in each difficulty works and sends to the back end correctly. 
+Continued to work on the anomaly codes to make sure that all the conditions in each difficulty works and sends to the back end correctly. I also continued to work on the Mental Health project. 
 
 ## Thursday July 21
 Today I launched d1 spd 2 and merged in the changes made in the previous days (changing the data anomalies to fit into spd 0), I spent most of the day working on adding anomaly codes into all the data and making sure that it is logged into a time sheet and also is sent to the backend. Now instead of a T/F if anomaly exists it send you an anomaly list if they exist. I also spent more time on the Mental Health project. I got the code running and started looking at the different libraries that the team was looking at. 
