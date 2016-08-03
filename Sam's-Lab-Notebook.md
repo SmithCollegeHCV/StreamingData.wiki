@@ -1,3 +1,20 @@
+## Wednesday Aug 3
+There was a couple things wrong with the tutorials so I fixed the spacing and the error directions which were incorrect. I then started documenting the tutorial code and added any new functions that were added into the general and create component files. I texted everything and then moved the changes onto the server so Jordan can launch the newest sets of experiments. 
+
+## Tuesday Aug 2 
+ I worked some more on tweaking the experiment codes. I added warnings when the user incorrectly tries to submit codes. I got to experiment with transitions which was interesting. These changes took longer than I expected I also finished the tutorials for d2 and d3. 
+
+
+## Monday Aug 1
+I figured out how to add the codes and chapters on monday. I cleaned up the python file and sent the results to artemis. I then started working on adding interaction to the d3 experiment. I added toggle buttons so you can choose multiple conditions in d3 and I removed tick marks from the experiments.I added brush max size limits. 
+
+## Sunday Aug 2
+Continued to  work on the mental health project for a couple of hours. Mostly trying to get the information into the right format. 
+
+## Friday July 27
+
+Worked on the mental health project. I was trying  to combine two files that created a tree. I had to figure out what values to encode and what to get rid of. I couldn't figure out how to add the chapter codes. I investigated the tree structure primarily because I was unfamiliar with the trees and also looked at tutorials to figure out how to add the Codes. 
+
 ## Thursday July 28
 I was double checking the tutorial pages and merged into master and sent the results to jordan. I then started working on the mental health project. I got both example programs running and I emailed Ji Won to see what each node should contain. I was mostly exploring the project and trying to make sense of the code before I started developing. Jordan got back to me and we changed out the interaction with screenshots as it might effect the results. That was a quick fix and I merged with master. Still waiting for tutorial 3 feedback but I think it will not take that much time to change that either because the structure of the tutorial is already set up. 
 
