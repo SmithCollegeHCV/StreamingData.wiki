@@ -1,5 +1,8 @@
+## Thursday 
+I spent the day working on the website layout at the cmp. I finished the background and the general layout of the website but still will be working it on it on Friday. 
+
 ## Wednesday Aug 3
-There was a couple things wrong with the tutorials so I fixed the spacing and the error directions which were incorrect. I then started documenting the tutorial code and added any new functions that were added into the general and create component files. I texted everything and then moved the changes onto the server so Jordan can launch the newest sets of experiments. 
+There was a couple things wrong with the tutorials so I fixed the spacing and the error directions which were incorrect. I then started documenting the tutorial code and added any new functions that were added into the general and create component files. I texted everything and then moved the changes onto the server so Jordan can launch the newest sets of experiments.I then started working on the website template for the hat project. I grabbed a color palette from the image that Jordan sent me and then I also grabbed backgrounds and vector graphics to make the website aesthetically pleasing. I also searched for hat images and images to populate the website and finally I also looked for fonts.  
 
 ## Tuesday Aug 2 
  I worked some more on tweaking the experiment codes. I added warnings when the user incorrectly tries to submit codes. I got to experiment with transitions which was interesting. These changes took longer than I expected I also finished the tutorials for d2 and d3. 
