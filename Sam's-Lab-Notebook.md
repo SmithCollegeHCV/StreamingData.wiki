@@ -2,10 +2,10 @@
 
 
 ## Thursday Aug 11th
-
+I continued to try to run unit tests this time with mocha as the test runner and then benv to mock the html page but it continued to fail. I am not sure how to run unit tests with d3 or how to mock the webpage so that I can test the components. It is vital to have unit tests because then you can do cross browser tests and it is frustrating that I cannot figure out how to do it.  After trying to do the browser tests, we went back to the cmp to take more photos and then I tried to run the model but it took a long time so I gave the photos to Jordan. It will take a long time!   
 
 ## Wednesday Aug 10th
-
+Using JSDOM with tape worked but then I was having trouble loading in d3 to test components. Most of the time the test failed. We met up to talk about the website and tried to create a model at the digital media center but the 3d modeling options were not that great and we decided to use the previous method of modelling with several different photos to create a model. We went to the cmp to start taking pictures.
 
 ## Tuesday Aug 9th 
 Finished the home page and sent it to Jordan. I then worked on trying to create unit tests for the experiment. I first tried to use tape with tape-run to do the unit tests but I found that I cannot test any of the experiments because I have to check things that use d3. I cannot mock a webpage, so I had to use JSDOM to try to mock the webpage. 
@@ -28,7 +28,7 @@ There was a couple things wrong with the tutorials so I fixed the spacing and th
 
 
 ## Monday Aug 1
-I figured out how to add the codes and chapters on monday. I cleaned up the python file and sent the results to artemis. I then started working on adding interaction to the d3 experiment. I added toggle buttons so you can choose multiple conditions in d3 and I removed tick marks from the experiments.I added brush max size limits. 
+I figured out how to add the codes and chapters on Monday. I cleaned up the python file and sent the results to artemis. I then started working on adding interaction to the d3 experiment. I added toggle buttons so you can choose multiple conditions in d3 and I removed tick marks from the experiments.I added brush max size limits. 
 
 ## Sunday Aug 2
 Continued to  work on the mental health project for a couple of hours. Mostly trying to get the information into the right format. 
