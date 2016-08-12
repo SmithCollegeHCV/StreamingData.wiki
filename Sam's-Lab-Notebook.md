@@ -1,4 +1,23 @@
-## Thursday 
+## Friday Aug 12th 
+
+
+## Thursday Aug 11th
+
+
+## Wednesday Aug 10th
+
+
+## Tuesday Aug 9th 
+Finished the home page and sent it to Jordan. I then worked on trying to create unit tests for the experiment. I first tried to use tape with tape-run to do the unit tests but I found that I cannot test any of the experiments because I have to check things that use d3. I cannot mock a webpage, so I had to use JSDOM to try to mock the webpage. 
+
+## Monday Aug 8th
+Worked on adding some finishing touches like buttons to navigate between pages. I then created views for all the pages and tried to mimic what a user's interaction might look like. I sent those to Jordan and then started working the home page. The home page went a lot faster because I already had all the content that I could need for it. Creating a photoshop template of a website takes a surprisingly large amount of time mostly because you have to find all the individual style elements and format them. 
+
+## Friday Aug 5 
+
+I continued working on the template of the website. I tried to think of all the possible use cases and added a nav bar and the potential sections that would be included. I created a color pallet of the fashion plate and worked. I set several frames for each section and generally continued to work on the layout of the page. 
+
+## Thursday Aug 4
 I spent the day working on the website layout at the cmp. I finished the background and the general layout of the website but still will be working it on it on Friday. 
 
 ## Wednesday Aug 3
